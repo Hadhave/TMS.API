@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Tms.Api.Api.csproj" />
+  <Project Path="Tms.Application/Tms.Application.csproj" />
+  <Project Path="Tms.Domain/Tms.Domain.csproj" />
+  <Project Path="Tms.Infrastructure/Tms.Infrastructure.csproj" />
+</Solution>

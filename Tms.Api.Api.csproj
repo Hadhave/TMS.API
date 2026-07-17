@@ -21,4 +21,19 @@
     <PackageReference Include="Scalar.AspNetCore" Version="2.16.11" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="Tms.Application\Tms.Application.csproj" />
+    <ProjectReference Include="Tms.Infrastructure\Tms.Infrastructure.csproj" />
+  </ItemGroup>
+
+
+  <PropertyGroup>
+  <DefaultItemExcludes>
+    $(DefaultItemExcludes);
+    Tms.Domain/**;
+    Tms.Application/**;
+    Tms.Infrastructure/**
+  </DefaultItemExcludes>
+</PropertyGroup>
+
 </Project>
