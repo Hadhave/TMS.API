@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Mvc;
-using TmsApi.Data;
+using Tms.Api.Data;
 using Microsoft.EntityFrameworkCore;
-namespace TmsApi.Controllers;
+namespace Tms.Api.Controllers;
 
 [ApiController]
 [Route("api/test")]

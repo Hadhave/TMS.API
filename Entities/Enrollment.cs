@@ -1,5 +1,5 @@
 using System;
-namespace TmsApi.Entities;
+namespace Tms.Api.Entities;
 public class Enrollment
 {
 public int Id { get; set; }

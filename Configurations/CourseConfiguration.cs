@@ -1,8 +1,8 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
-using TmsApi.Entities;
+using Tms.Api.Entities;
 
-namespace TmsApi.Configurations;
+namespace Tms.Api.Configurations;
 
 public class CourseConfiguration
     : IEntityTypeConfiguration<Course>
@@ -19,7 +19,15 @@ public class CourseConfiguration
             .IsRequired()
             .HasMaxLength(200);
 
-        builder.Property(c => c.Capacity)
+
+             builder.HasIndex(c => c.Code)
+            .IsUnique();
+
+        builder.HasMany(c => c.Enrollments)
+            .WithOne(e => e.Course)
+            .HasForeignKey(e => e.CourseId);
+
+        builder.Property(c => c.MaxCapacity)
             .IsRequired();
     }
 }
